@@ -1,0 +1,71 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  height: 100vh;
+  background-color: #13162b;
+  display: grid;
+  place-items: center;
+}
+
+.container {
+  position: relative;
+  width: 80vmin;
+  background-color: #191c37;
+  padding: 100px 40px;
+  border-radius: 9px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+.container:after {
+  content: '';
+  position: absolute;
+  width: 85%;
+  height: 120%;
+  left: 7.5%;
+  bottom: -10%;
+  z-index: -1;
+  background-color: #0087ff;
+  border-radius: 9px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 80px;
+  color: #fff;
+}
+
+.btns {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 80px;
+}
+
+.btns button {
+  width: 130px;
+  padding: 15px 0;
+  font-size: 18px;
+  border: none;
+  outline: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button.inc,
+button.dec {
+  background-color: #0087ff;
+  color: #fff;
+}
+
+button.res {
+  background-color: transparent;
+  border: 4px solid #0087ff;
+  color: #0087ff;
+}
