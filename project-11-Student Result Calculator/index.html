@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Result Calculator</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Student Result <span>Calculator</span></h1>
+      <div class="input-boxes">
+        <input type="text" placeholder="Bangla Marks" id="bangla" />
+        <input type="text" placeholder="English Marks" id="english" />
+        <input type="text" placeholder="Math Marks" id="math" />
+      </div>
+      <div class="result-btn">
+        <button onclick="result()" id="result">Result</button>
+      </div>
+      <div id="result-container"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
